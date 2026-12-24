@@ -1,4 +1,4 @@
-<!-- doc-version: 0.18.1 -->
+<!-- doc-version: 0.18.2 -->
 # Recovery Acceptance Proposal
 
 Status: accepted for protocol implementation design; not yet normative.

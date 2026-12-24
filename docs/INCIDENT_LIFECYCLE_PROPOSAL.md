@@ -1,4 +1,4 @@
-<!-- doc-version: 0.18.1 -->
+<!-- doc-version: 0.18.2 -->
 # Incident Lifecycle Proposal
 
 Status: accepted for private incubation; second private case observed; not yet

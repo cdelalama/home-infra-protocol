@@ -1,4 +1,4 @@
-<!-- doc-version: 0.18.1 -->
+<!-- doc-version: 0.18.2 -->
 # Versioning Rules
 
 Home Infra Protocol uses Semantic Versioning.

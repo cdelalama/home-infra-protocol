@@ -2,6 +2,13 @@
 
 All notable changes to Home Infra Protocol are tracked here.
 
+## [0.18.2] - 2026-12-24
+
+### Changed
+
+- Adopt DocKit 4.34.4 for topic recovery and a choice before future upgrades.
+  [Recovery procedure](docs/RESUMING_WORK.md). Preserve project-specific checks and earlier evidence.
+
 ## [0.18.1] - 2026-11-20
 
 ### Changed

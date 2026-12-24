@@ -1,4 +1,4 @@
-<!-- doc-version: 0.18.1 -->
+<!-- doc-version: 0.18.2 -->
 # LLM Documentation
 
 This directory is working memory for LLM-assisted maintenance.

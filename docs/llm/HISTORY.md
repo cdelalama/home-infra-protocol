@@ -1,3 +1,6 @@
+- 2026-12-24 - Codex - Source 0.18.2. Adopt DocKit 4.34.4 for [topic recovery](RESUME.md) and the upgrade choice. See [scope and ownership](DOCKIT_ADOPTION.md). Prior evidence and product work retained. Trace: role=executor; state=dockit-source-adoption; validation=compare-managed-files-and-cold-retrieval; next=verify-published-checkout. Dossier=no_change.
+
+<!-- doc-version: 0.18.2 -->
 - 2026-11-20 - Codex - Selectively installed reviewed DocKit aa04548 disposable-runtime policy and advisory checker; managed hashes/selected checks recorded by Home Infra. Runtime and product priorities unchanged; Dossier no_change for tooling-only adoption.
 - 2026-11-14 - Codex - R14 exact Opus5.5/high SOURCE_GO and conditional OPERATION_GO; per-request no-store Portal proof closes R13 P1. Correct owner maintenance scope returns INCOMPLETE_UNRESOLVED for existing nas-backup and home-infra-protocol admissions; full documentary closeout pending. Explicit intake remains FAIL/missing admission and is not called integration acceptance. Earlier foreign-base scope errors are superseded by owner base e63dc262. No runtime mutation yet. Trace: role=executor; state=reviewed-maintenance-candidate; validation=9-policy-23-monitor-legacy-shell-real-state-fixtures; next=source-publication-and-bounded-maintenance; Dossier=refresh-required.
 

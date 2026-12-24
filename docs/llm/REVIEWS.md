@@ -1,3 +1,4 @@
+<!-- doc-version: 0.18.2 -->
 ## 2026-11-14 - Scheduled-execution exception maintenance
 
 Exact claude-opus-5-5/high; canonicalModel verified. Native session

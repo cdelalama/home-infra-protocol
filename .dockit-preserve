@@ -1,0 +1,6 @@
+# Project-owned copies reviewed during DocKit 4.34.4 adoption.
+# Compare applicable upstream changes before changing these paths.
+docs/version-sync-manifest.yml
+scripts/bump-version.sh
+scripts/check-version-sync.sh
+scripts/test-validator.sh

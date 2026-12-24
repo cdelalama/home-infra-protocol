@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "version": "4.34.4",
+  "mode": "full",
+  "owner_files": [
+    "docs/version-sync-manifest.yml",
+    "scripts/bump-version.sh",
+    "scripts/check-version-sync.sh",
+    "scripts/test-validator.sh"
+  ],
+  "excluded_sections": [],
+  "managed_sha256": "783e1b3b085119833e242e6f632f75dc14bcaffc72e5c8b53d83522687ca1cbb",
+  "source": "465eb09deb03bb88741847ec3c31b827c0af41ea"
+}

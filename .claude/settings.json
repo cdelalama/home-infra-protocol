@@ -5,8 +5,13 @@
         "hooks": [
           {
             "type": "command",
-            "command": "sh -c 'if [ -x scripts/dockit-bootstrap-context.sh ]; then scripts/dockit-bootstrap-context.sh --json; fi'",
-            "timeout": 5
+            "command": "exec sh \"${CLAUDE_PROJECT_DIR:?}/scripts/dockit-bootstrap-context.sh\" --json --project \"$CLAUDE_PROJECT_DIR\"",
+            "timeout": 15
+          },
+          {
+            "type": "command",
+            "command": "exec sh \"${CLAUDE_PROJECT_DIR:?}/scripts/dockit-session-gate.sh\" --start --project \"$CLAUDE_PROJECT_DIR\"",
+            "timeout": 15
           }
         ]
       }
@@ -16,20 +21,10 @@
         "hooks": [
           {
             "type": "command",
-            "command": "sh -c 'if ! DOCKIT_ALLOW_READ_ONLY_SKIP=1 scripts/dockit-validate-session.sh --json --quiet >/dev/null 2>&1; then printf \"{\\\"decision\\\":\\\"block\\\",\\\"reason\\\":\\\"Documentation not up to date. Update docs/llm/HANDOFF.md (Last Updated date) and add an entry to docs/llm/HISTORY.md before ending the session. Run: scripts/dockit-validate-session.sh --human\\\"}\"; fi'",
-            "timeout": 10
-          }
-        ]
-      }
-    ],
-    "PostToolUse": [
-      {
-        "matcher": "Write|Edit",
-        "hooks": [
-          {
-            "type": "command",
-            "command": "sh -c 'if ! scripts/dockit-validate-session.sh --json --quiet --check handoff-date --check history-entry >/dev/null 2>&1; then printf \"{\\\"additionalContext\\\":\\\"Reminder: docs/llm/HANDOFF.md and/or docs/llm/HISTORY.md need updating for today.\\\"}\"; fi'",
-            "timeout": 5
+            "command": "exec sh \"$CLAUDE_PROJECT_DIR/scripts/dockit-session-gate.sh\" --stop",
+            "timeout": 20,
+            "onFailure": "block",
+            "shell": "bash"
           }
         ]
       }

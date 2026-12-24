@@ -598,10 +598,10 @@ TRACE_STATUS_REPO="$TMP_ROOT/trace-status"
 init_repo "$TRACE_STATUS_REPO"
 TRACE_STATUS_HASH=$(git -C "$TRACE_STATUS_REPO" rev-parse --short=7 HEAD)
 expect_pass "trace-status emits current HEAD and clean repo state" \
-    sh -c "'$TRACE_STATUS' --project '$TRACE_STATUS_REPO' --role executor --subject smoke --validation smoke-pass --next operator >'$OUT' && grep -q 'HEAD=$TRACE_STATUS_HASH' '$OUT' && grep -q 'Repo state: .*clean' '$OUT'"
+    sh -c "'$TRACE_STATUS' --format text --project '$TRACE_STATUS_REPO' --role executor --subject smoke --validation smoke-pass --next operator >'$OUT' && grep -q 'HEAD=$TRACE_STATUS_HASH' '$OUT' && grep -q 'Repo state: .*clean' '$OUT'"
 
 expect_pass "trace-status accepts advisor role" \
-    sh -c "'$TRACE_STATUS' --project '$TRACE_STATUS_REPO' --role advisor --subject smoke --validation smoke-pass --next operator >'$OUT' && grep -q 'Role: advisor' '$OUT'"
+    sh -c "'$TRACE_STATUS' --format text --project '$TRACE_STATUS_REPO' --role advisor --subject smoke --validation smoke-pass --next operator >'$OUT' && grep -q 'Role: advisor' '$OUT'"
 
 cat >"$TRACE_REPO/docs/llm/HISTORY.md" <<EOF
 # History
